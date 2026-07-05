@@ -26,17 +26,6 @@ I'm passionate about building meaningful technology through **Artificial Intelli
 
 ---
 
-## 🌱 Currently Exploring
-
-- 🤖 Artificial Intelligence & AI Integration
-- 🌐 Full Stack Web Development
-- ⚡ IoT & Embedded Systems
-- 🐍 Python & Flask
-- 🎨 UI/UX Design
-- ☁️ Modern Web Technologies
-
----
-
 ## 💼 Professional Experience
 
 ### 🚀 Co-Founder & Head of Video Editing Department
@@ -54,14 +43,6 @@ I'm passionate about building meaningful technology through **Artificial Intelli
 - Create promotional videos, infotainment content, and social media campaigns.
 - Design posters, thumbnails, branding assets, and marketing creatives.
 - Collaborate with international creative teams to deliver professional media content.
-
----
-
-### 💻 Freelance Video Editor & Graphic Designer
-**Self Employed** *(2023 – Present)*
-
-- Produced marketing, educational, and branding videos.
-- Designed logos, posters, thumbnails, and digital graphics for multiple clients.
 
 ---
 
@@ -94,22 +75,6 @@ I'm passionate about building meaningful technology through **Artificial Intelli
 `After Effects`
 `CapCut Pro`
 
-### ⚙️ Tools
-
-`Git`
-`GitHub`
-`VS Code`
-
----
-
-## 🏆 Achievements
-
-🥉 **3rd Position** — Poster Presentation *(Merit-Based Research)*
-
-InnovoCom Hackathon
-
-JIS College of Engineering
-
 ---
 
 📄 **Published Research Paper**
@@ -119,16 +84,6 @@ JIS College of Engineering
 Published in **IJRAR Journal**
 
 DOI: **10.56975/ijrar.v12i3.319058**
-
----
-
-## 🚀 Featured Projects
-
-- 🏥 SilentAid — IoT-Based Patient Alert System
-- ⚡ Logic Gate Inspection System
-- 🤖 AI-Based Intelligent Applications
-- 🌐 Full Stack Web Projects
-- 🎨 Creative Branding & Media Projects
 
 ---
 
