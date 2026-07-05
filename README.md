@@ -5,14 +5,14 @@
 </p>
 
 <p align="center">
-<b>💻 CS Student • 🚀 Startup Co-Founder • 🤖 AI & IoT Enthusiast</b>
+<b>💻 CS Student • 🚀 Startup Co-Founder • 🤖 Graphic & Motion Editor</b>
 </p>
 
 ---
 
-<h2 align="center">🚀 About Me</h2>
+<h2 align="Left">🚀 About Me</h2>
 
-<p align="center">
+<p align="left">
 A dedicated <b>Computer Science student</b> who thinks in logic gates with stories,
 builds in code, and designs with purpose. Whether it's debugging a Python script,
 crafting responsive front-end layouts, or editing videos frame-by-frame, I approach
