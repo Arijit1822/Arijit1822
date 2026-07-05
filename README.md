@@ -25,6 +25,12 @@ As the **Co-Founder of StartUp Medico**, I've learned to balance structured soft
 I'm passionate about building meaningful technology through **Artificial Intelligence, Full-Stack Development, IoT, Motion Graphics, and UI/UX Design**, while continuously learning, experimenting, and improving every day.
 
 ---
+## 🐍 Contribution Graph
+
+<p align="center">
+  <img src="./github-contribution-grid-snake.svg" alt="snake animation">
+</p>
+---
 
 ## 💼 Professional Experience
 
