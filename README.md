@@ -93,17 +93,4 @@ DOI: **10.56975/ijrar.v12i3.319058**
 
 ---
 
-## 📫 Let's Connect
-
-📧 **Email**
-> arijitd1822@gmail.com
-
-💼 **LinkedIn**
-> https://linkedin.com/in/arijittdey/
-
-🎥 **Vimeo**
-> https://vimeo.com/user222926357
-
----
-
 > **"Code with Logic. Design with Purpose. Build with Impact."**
