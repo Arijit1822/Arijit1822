@@ -28,7 +28,7 @@ into practical solutions while continuously learning, building, and optimizing.
 
 - 💼 Video Editor & Graphic Designer @ **Peace Entertainment Media (USA)**
 - 🚀 Co-Founder & Head of Video Editing @ **StartUp Medico**
-- 🤖 Passionate about **Data Analytics & Full Stack Development**
+- 🤖 Passionate about **Data Analytics & Full Stack Dev**
 - 🛠️ Building real-world software and hardware solutions
 - 📄 Published Research Paper in **IJRAR**
 - 🥉 3rd Place — **InnovoCom**
