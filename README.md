@@ -21,7 +21,7 @@ every task like solving a real-world algorithm.
 As the <b>Co-Founder of a media-tech startup</b>, I've learned to balance creative
 flow with structured development cycles. Passionate about <b>Full-Stack Development,
 Artificial Intelligence, IoT, and Motion Graphics</b>, I enjoy transforming ideas
-into practical solutions while continuously learning, building and optimizing..
+into practical solutions while continuously learning, building and optimizing.
 </p>
 
 ---
