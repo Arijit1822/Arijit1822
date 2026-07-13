@@ -14,14 +14,14 @@
 
 <p align="left">
 A dedicated <b>Computer Science student</b> who thinks in logic gates with stories,
-builds in code, and designs with purpose. Whether it's debugging a Python script,
+builds in code and designs with purpose. Whether it's debugging a Python script,
 crafting responsive front-end layouts, or editing videos frame-by-frame, I approach
 every task like solving a real-world algorithm.
 <br><br>
 As the <b>Co-Founder of a media-tech startup</b>, I've learned to balance creative
 flow with structured development cycles. Passionate about <b>Full-Stack Development,
 Artificial Intelligence, IoT, and Motion Graphics</b>, I enjoy transforming ideas
-into practical solutions while continuously learning, building, and optimizing.
+into practical solutions while continuously learning, building and optimizing.
 </p>
 
 ---
